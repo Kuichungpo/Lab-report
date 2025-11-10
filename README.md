@@ -1,7 +1,7 @@
 # Lab-report
 Intro:  This lab is focused on GNSS data collection, raw GNSS data processing to observe useful information, including satellites per epoch, GDOP positioning output and error metrics.
 
-Link
+Link https://github.com/Kuichungpo/Lab-report/blob/main/Poly%EF%BC%B5_AAE4203_Lab_report.pdf
 
 # How it's made
 
